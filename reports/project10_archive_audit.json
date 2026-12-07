@@ -1,0 +1,346 @@
+{
+  "source_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "archive_sha256": {
+    "original": "5e9e5013445468ee34165a4a32ff6d41b79c39998b506522cbe6dc781c882e3b",
+    "replication": "8e9aa25859cf06c9849abd3d3844f538715b93a88b486c85b8df65d8f06ec0de",
+    "corrected": "39a3505acab5bed98306a9f594063d425d6ef5f53768079b2fcd8db14fdc01b6",
+    "memray": "bfef3d3ed9b6fb0a5d264fe2e2d992f9f8ba9a051a308cf767b0209f45c25a4a"
+  },
+  "verification": {
+    "original": {
+      "cells": 60,
+      "runs": 900,
+      "csv_rows": 180,
+      "rss_distinct_run_values": 1,
+      "distinct_runtime_runner": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+    },
+    "replication": {
+      "cells": 60,
+      "runs": 900,
+      "csv_rows": 180,
+      "rss_distinct_run_values": 2,
+      "distinct_runtime_runner": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43"
+    },
+    "rss": {
+      "runs": 540,
+      "cells": 60,
+      "csv_rows": 180,
+      "zeros": 0,
+      "min_bytes": 5910528,
+      "max_bytes": 307683328,
+      "samples_min_median_max": [
+        4,
+        150.0,
+        2076
+      ]
+    },
+    "python": {
+      "runs": 540,
+      "cells": 60,
+      "csv_rows": 180,
+      "zeros": 0,
+      "min_bytes": 14695964,
+      "max_bytes": 230059238
+    },
+    "memray": {
+      "runs": 24,
+      "cells": 8,
+      "csv_rows": null,
+      "zeros": 0,
+      "min_bytes": 13672472,
+      "max_bytes": 191972685
+    }
+  },
+  "winners": {
+    "original": {
+      "apriori": 10,
+      "eclat": 50
+    },
+    "replication": {
+      "apriori": 11,
+      "eclat": 49
+    },
+    "rss": {
+      "eclat": 60
+    },
+    "python": {
+      "eclat": 60
+    },
+    "memray": {
+      "eclat": 4,
+      "apriori": 4
+    },
+    "original-old-rss": {
+      "apriori+eclat+fpgrowth": 60
+    },
+    "replication-old-rss": {
+      "apriori+eclat+fpgrowth": 60
+    }
+  },
+  "overlap": {
+    "original:replication": {
+      "agree": 59,
+      "total": 60,
+      "examples": [
+        [
+          [
+            0.7,
+            0.01,
+            2
+          ],
+          "eclat",
+          "apriori"
+        ]
+      ]
+    },
+    "rss:python": {
+      "agree": 60,
+      "total": 60,
+      "examples": []
+    },
+    "rss:memray": {
+      "agree": 4,
+      "total": 8,
+      "examples": [
+        [
+          [
+            0.5,
+            0.05,
+            2
+          ],
+          "eclat",
+          "apriori"
+        ],
+        [
+          [
+            0.5,
+            0.05,
+            4
+          ],
+          "eclat",
+          "apriori"
+        ],
+        [
+          [
+            1.0,
+            0.05,
+            2
+          ],
+          "eclat",
+          "apriori"
+        ],
+        [
+          [
+            1.0,
+            0.05,
+            4
+          ],
+          "eclat",
+          "apriori"
+        ]
+      ]
+    },
+    "python:memray": {
+      "agree": 4,
+      "total": 8,
+      "examples": [
+        [
+          [
+            0.5,
+            0.05,
+            2
+          ],
+          "eclat",
+          "apriori"
+        ],
+        [
+          [
+            0.5,
+            0.05,
+            4
+          ],
+          "eclat",
+          "apriori"
+        ],
+        [
+          [
+            1.0,
+            0.05,
+            2
+          ],
+          "eclat",
+          "apriori"
+        ],
+        [
+          [
+            1.0,
+            0.05,
+            4
+          ],
+          "eclat",
+          "apriori"
+        ]
+      ]
+    }
+  },
+  "controls": {
+    "rss": {
+      "baseline_rss_bytes": 159105024,
+      "sampled_peak_rss_bytes": 192692224,
+      "delta_rss_bytes": 33587200,
+      "samples": 26
+    },
+    "python": {
+      "peak_python_bytes": 33554645
+    },
+    "memray_peak_bytes": 33554681
+  },
+  "memray_overlap_MiB": {
+    "(0.5, 0.005, 2)": {
+      "apriori": [
+        125.672,
+        74.651,
+        73.901
+      ],
+      "eclat": [
+        16.641,
+        18.441,
+        18.431
+      ],
+      "fpgrowth": [
+        189.547,
+        131.68,
+        89.963
+      ]
+    },
+    "(0.5, 0.005, 4)": {
+      "apriori": [
+        126.199,
+        74.649,
+        33.661
+      ],
+      "eclat": [
+        16.32,
+        18.751,
+        18.707
+      ],
+      "fpgrowth": [
+        193.848,
+        133.956,
+        93.019
+      ]
+    },
+    "(0.5, 0.05, 2)": {
+      "apriori": [
+        106.543,
+        54.562,
+        13.039
+      ],
+      "eclat": [
+        10.355,
+        14.015,
+        13.972
+      ],
+      "fpgrowth": [
+        134.984,
+        80.601,
+        39.686
+      ]
+    },
+    "(0.5, 0.05, 4)": {
+      "apriori": [
+        105.324,
+        54.556,
+        13.039
+      ],
+      "eclat": [
+        12.191,
+        14.015,
+        14.016
+      ],
+      "fpgrowth": [
+        133.348,
+        80.592,
+        39.7
+      ]
+    },
+    "(1.0, 0.005, 2)": {
+      "apriori": [
+        165.195,
+        109.715,
+        68.793
+      ],
+      "eclat": [
+        38.445,
+        37.074,
+        37.063
+      ],
+      "fpgrowth": [
+        287.016,
+        218.344,
+        178.61
+      ]
+    },
+    "(1.0, 0.005, 4)": {
+      "apriori": [
+        166.266,
+        109.721,
+        68.903
+      ],
+      "eclat": [
+        38.773,
+        37.42,
+        37.39
+      ],
+      "fpgrowth": [
+        291.453,
+        219.4,
+        183.079
+      ]
+    },
+    "(1.0, 0.05, 2)": {
+      "apriori": [
+        112.484,
+        63.696,
+        22.183
+      ],
+      "eclat": [
+        28.879,
+        28.166,
+        28.136
+      ],
+      "fpgrowth": [
+        179.824,
+        122.018,
+        81.192
+      ]
+    },
+    "(1.0, 0.05, 4)": {
+      "apriori": [
+        112.672,
+        63.693,
+        22.169
+      ],
+      "eclat": [
+        28.875,
+        28.166,
+        28.167
+      ],
+      "fpgrowth": [
+        181.84,
+        122.02,
+        81.206
+      ]
+    }
+  },
+  "replication_over_original_runtime_median_ratio": {
+    "apriori": 0.9164435231496724,
+    "eclat": 1.0545089848392748,
+    "fpgrowth": 0.8598886155549176
+  },
+  "scope_by_length": {
+    "2": 20,
+    "3": 20,
+    "4": 20
+  }
+}
